@@ -9,5 +9,6 @@
         public ComponentManufactorers componentManufacturers { get; set; } = null!;
         public int ComponentTypesId { get; set; }
         public ComponentTypes componentTypes { get; set; } = null!;
+        public IEnumerable<PCComponents> PcComponents { get; set; } = null!;
     }
 }
