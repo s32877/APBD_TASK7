@@ -1,4 +1,6 @@
-﻿namespace WebApplication1.DTOs;
+﻿using System.ComponentModel.DataAnnotations;
+
+namespace WebApplication1.DTOs;
 
 // GET api/pcs
 public class PcGetAllDto
@@ -33,6 +35,7 @@ public class ComponentItemDto
 // POST / PUT request 
 public class PcUpsertDto
 {
+    [Required]
     public string Name { get; set; } = string.Empty;
     public float Weight { get; set; }
     public int Warranty { get; set; }
